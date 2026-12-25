@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>RailOne link test</title>
+<style>
+  body { margin: 0 auto; max-width: 420px; padding: 20px; font: 18px/1.45 system-ui, sans-serif; color: #1c2733; background: #f4f7fa; }
+  a { display: block; margin: 12px 0; padding: 14px; border-radius: 12px; background: #0b5cad; color: #fff;
+      text-align: center; text-decoration: none; font-weight: 600; }
+  small { color: #5a6875; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<p><b>Which button opens RailOne?</b><br>Press one, look at what opens, come back, and press the next.</p>
+<a href="intent://devaaikyam.indianrailways.gov.in/shotsClient/app/regisHelpAndSupport#Intent;scheme=https;package=org.cris.aikyam;end">Button 1</a>
+<a href="intent://devaaikyam.indianrailways.gov.in/#Intent;scheme=https;package=org.cris.aikyam;end">Button 2</a>
+<a href="intent://#Intent;scheme=https;package=org.cris.aikyam;end">Button 3</a>
+<a href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=org.cris.aikyam;end">Button 4</a>
+<a href="android-app://org.cris.aikyam">Button 5</a>
+<a href="https://devaaikyam.indianrailways.gov.in/shotsClient/app/regisHelpAndSupport">Button 6</a>
+<small id="browser"></small>
+<!-- Shown for a screenshot only. This page keeps and sends nothing -->
+<script>document.getElementById("browser").textContent = "Browser: " + navigator.userAgent;</script>
+</body>
+</html>
